@@ -1,0 +1,52 @@
+{
+    "blogs": [
+        {
+            "id": 1,
+            "title": "Future of Fintech",
+            "category": [
+                "FINANCE",
+                "TECH"
+            ],
+            "description": "Exploring how AI and blockchain are reshaping financial services",
+            "date": "2026-01-11T09:12:45.120Z",
+            "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg",
+            "content": "Full blog content..."
+        },
+        {
+            "id": 2,
+            "title": "Sustainable Tech Innovations",
+            "category": [
+                "TECH",
+                "ENVIRONMENT"
+            ],
+            "description": "Highlighting the latest technological advancements promoting sustainability",
+            "date": "2026-02-05T14:30:00.000Z",
+            "coverImage": "https://images.pexels.com/photos/1181355/pexels-photo-1181355.jpeg",
+            "content": "Full blog content..."
+        },
+        {
+            "id": 3,
+            "title": "AI in Everyday Life",
+            "category": [
+                "TECH",
+                "LIFESTYLE"
+            ],
+            "description": "How artificial intelligence is becoming an integral part of our daily routines",
+            "date": "2026-03-15T08:45:30.500Z",
+            "coverImage": "https://images.pexels.com/photos/5473953/pexels-photo-5473953.jpeg",
+            "content": "Full blog content..."
+        },
+        {
+            "id": 4,
+            "title": "The Rise of Remote Work",
+            "category": [
+                "BUSINESS",
+                "TECH"
+            ],
+            "description": "Analyzing the shift towards remote work and its implications for businesses",
+            "date": "2026-04-20T11:20:15.250Z",
+            "coverImage": "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg",
+            "content": "Full blog content..."
+        }
+    ]
+}
